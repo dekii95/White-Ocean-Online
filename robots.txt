@@ -1,0 +1,12 @@
+# robots.txt — White Ocean Online (Ash Pinnacle, Wien)
+# Maschinenlesbarer Nutzungsvorbehalt gem. § 42h Abs. 3 UrhG (Text- und Data-Mining)
+
+User-agent: *
+Allow: /
+Content-Signal: ai-train=no, search=yes, ai-input=no
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /

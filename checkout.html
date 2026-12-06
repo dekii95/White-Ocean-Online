@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abo bestellen (Mock-Checkout) — White Ocean Online | Ash Pinnacle GmbH</title>
+  <meta name="description" content="Gemockter Bestellprozess für dein White Ocean Online Abonnement bei der Ash Pinnacle GmbH.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-crest.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Zum Hauptinhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-link">
+        <img class="brand-mark" src="assets/img/logo-crest.svg" alt="" width="38" height="38" aria-hidden="true">
+        <span class="brand-text">
+          <span class="brand-title">White Ocean Online</span>
+          <span class="brand-subtitle">Ash Pinnacle · Wien</span>
+        </span>
+      </div>
+
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Startseite</a></li>
+          <li><a class="nav-link" href="index.html#abo-shop">Abo &amp; Preise</a></li>
+          <li><a class="nav-link" href="about.html"><span lang="en">About Us</span> &amp; Marken</a></li>
+          <li><a class="nav-link" href="lizenz.html">Lizenz</a></li>
+          <li><a class="nav-link" href="urheberrecht.html">Urheberrecht</a></li>
+          <li><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+        </ul>
+        <a class="btn btn--gold header-cta" href="checkout.html" aria-current="page">Abo wählen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Brotkrümelnavigation">
+          <ol>
+            <li><a href="index.html">Startseite</a></li>
+            <li aria-current="page">Abo-Bestellung (Mock)</li>
+          </ol>
+        </nav>
+        <span class="eyebrow">Webshop Checkout (Gemockt)</span>
+        <h1 id="page-title">White Ocean Online Abonnement abschließen</h1>
+        <p>
+          Wähle dein gewünschtes Abo-Intervall für vollen Zugriff auf das gesamte Spiel.
+          <em>Hinweis: Dieser Bestellprozess ist rein statisch gemockt – es werden keine Daten gespeichert oder übertragen.</em>
+        </p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="checkout-form-heading">
+      <div class="container container--narrow">
+        <div id="mock-bestaetigung" class="mock-feedback" role="status">
+          <strong>Mock-Bestellung erfolgreich abgeschlossen!</strong>
+          Vielen Dank für dein Interesse an <em>White Ocean Online</em>. Da es sich um eine statische Übungs-Website
+          ohne Backend handelt, wurden keine personenbezogenen Daten gespeichert, versendet oder verrechnet.
+          <div class="mt-sm">
+            <a href="index.html">Zurück zur Startseite</a>
+          </div>
+        </div>
+
+        <div class="legal-content">
+          <h2 id="checkout-form-heading">Bestellübersicht &amp; Kundendaten</h2>
+          <p class="text-secondary">
+            Alle mit <span class="required-indicator" aria-hidden="true">*</span> gekennzeichneten Felder sind Pflichtfelder.
+          </p>
+
+          <form id="plan-auswahl" action="#mock-bestaetigung" method="get">
+            <fieldset class="form-fieldset">
+              <legend>1. Abonnement-Laufzeit wählen <span class="required-indicator" aria-hidden="true">*</span></legend>
+              <div class="radio-plan-list">
+                <label class="radio-plan-item" for="abo-1m">
+                  <input type="radio" id="abo-1m" name="abo" value="1m" required>
+                  <span>
+                    <strong>1-Monats-Abo — 12,99&nbsp;€ / Monat</strong><br>
+                    <span class="text-sm text-secondary">Abrechnung monatlich (12,99&nbsp;€ inkl. MwSt.) · Voller Spielzugriff</span>
+                  </span>
+                </label>
+
+                <label class="radio-plan-item" for="abo-3m">
+                  <input type="radio" id="abo-3m" name="abo" value="3m">
+                  <span>
+                    <strong>3-Monats-Abo — 11,99&nbsp;€ / Monat</strong><br>
+                    <span class="text-sm text-secondary">Abrechnung alle 3 Monate (35,97&nbsp;€ inkl. MwSt.) · Voller Spielzugriff</span>
+                  </span>
+                </label>
+
+                <label class="radio-plan-item" for="abo-6m">
+                  <input type="radio" id="abo-6m" name="abo" value="6m" checked>
+                  <span>
+                    <strong>6-Monats-Abo — 10,99&nbsp;€ / Monat (Beliebte Wahl)</strong><br>
+                    <span class="text-sm text-secondary">Abrechnung alle 6 Monate (65,94&nbsp;€ inkl. MwSt.) · Voller Spielzugriff</span>
+                  </span>
+                </label>
+
+                <label class="radio-plan-item" for="abo-12m">
+                  <input type="radio" id="abo-12m" name="abo" value="12m">
+                  <span>
+                    <strong>12-Monats-Abo — 9,99&nbsp;€ / Monat (Bester Preis)</strong><br>
+                    <span class="text-sm text-secondary">Jährliche Abrechnung (119,88&nbsp;€ inkl. MwSt.) · Voller Spielzugriff</span>
+                  </span>
+                </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-fieldset">
+              <legend>2. Account- &amp; Rechnungsangaben (Gemockt)</legend>
+
+              <div class="form-group">
+                <label class="form-label" for="checkout-name">
+                  Vollständiger Name <span class="required-indicator" aria-hidden="true">*</span>
+                </label>
+                <input class="form-control" type="text" id="checkout-name" name="name" autocomplete="name" required>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="checkout-email">
+                  E-Mail-Adresse für den Spiel-Account <span class="required-indicator" aria-hidden="true">*</span>
+                </label>
+                <span class="form-hint" id="checkout-email-hint">Beispiel: spielerin@beispiel.at (wird im Mock nicht übertragen)</span>
+                <input class="form-control" type="email" id="checkout-email" name="email" autocomplete="email" aria-describedby="checkout-email-hint" required>
+              </div>
+
+              <div class="form-group mb-0">
+                <label class="form-label" for="checkout-payment">
+                  Zahlungsart (Mock-Auswahl) <span class="required-indicator" aria-hidden="true">*</span>
+                </label>
+                <select class="form-control" id="checkout-payment" name="zahlung" required>
+                  <option value="eps">EPS-Überweisung (Österreich)</option>
+                  <option value="sepa">SEPA-Lastschrift</option>
+                  <option value="kreditkarte">Kredit- / Debitkarte</option>
+                  <option value="paypal">PayPal</option>
+                </select>
+              </div>
+            </fieldset>
+
+            <fieldset class="form-fieldset">
+              <legend>3. Lizenz (<span lang="en">Clickwrap</span>) &amp; Hinweise</legend>
+
+              <div class="form-group">
+                <div class="checkbox-row">
+                  <input type="checkbox" id="accept-eula" name="eula" value="akzeptiert" required>
+                  <label for="accept-eula">
+                    Ich habe die <a href="lizenz.html">Lizenzbedingungen (EULA)</a> der Ash Pinnacle GmbH gelesen und stimme ihnen zu <span class="required-indicator" aria-hidden="true">*</span>.
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div class="checkbox-row">
+                  <input type="checkbox" id="accept-fagg" name="fagg" value="zugestimmt" required>
+                  <label for="accept-fagg">
+                    Ich möchte, dass mein Zugang zu <em>White Ocean Online</em> sofort nach der Bestellung freigeschaltet wird (noch vor Ablauf der 14-tägigen Rücktrittsfrist nach dem FAGG). Mir ist bewusst, dass das Rücktrittsrecht damit anteilig bzw. bei voller Bereitstellung entfällt <span class="required-indicator" aria-hidden="true">*</span>.
+                  </label>
+                </div>
+              </div>
+
+              <p class="text-sm text-secondary mb-0">
+                <strong>Hinweis:</strong> In einem echten Webshop würden deine Daten nur für die Bestellung genutzt
+                (siehe <a href="datenschutz.html#webshop-abo">Datenschutzerklärung</a>). Kündigungen sind jederzeit zum
+                Ende der Laufzeit möglich (siehe <a href="lizenz.html#abo-laufzeit">Lizenzbedingungen</a>). Da diese
+                Website nur ein statischer Prototyp ist, werden keine Daten gesendet und kein echter Vertrag abgeschlossen.
+              </p>
+            </fieldset>
+
+            <button type="submit" class="btn btn--primary btn--full">
+              Zahlungspflichtig bestellen (Statischer Mock)
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand-link" href="index.html">
+            <img class="brand-mark" src="assets/img/logo-crest.svg" alt="" width="36" height="36" aria-hidden="true">
+            <span class="brand-text">
+              <span class="brand-title">White Ocean Online</span>
+              <span class="brand-subtitle">Ein Spiel von Ash Pinnacle</span>
+            </span>
+          </a>
+          <p class="footer-copy">
+            Ash Pinnacle GmbH · Standort Wien, Österreich.<br>
+            Offizieller statischer Webshop-Prototyp im Rahmen der Lehrveranstaltung Daten- und Informatikrecht.
+          </p>
+        </div>
+
+        <nav aria-label="Produkt und Unternehmen">
+          <h2 class="footer-heading">Spiel &amp; Studio</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Startseite</a></li>
+            <li><a href="index.html#spielwelt">Spielfunktionen &amp; Zielgruppe</a></li>
+            <li><a href="index.html#abo-shop">Abo-Modelle &amp; Preise</a></li>
+            <li><a href="checkout.html" aria-current="page">Abo bestellen (Mock)</a></li>
+            <li><a href="about.html"><span lang="en">About Us</span> &amp; Marken</a></li>
+            <li><a href="kontakt.html">Kontakt &amp; Hilfe</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Rechtliches und Barrierefreiheit">
+          <h2 class="footer-heading">Rechtliches &amp; Pflichtangaben</h2>
+          <ul class="footer-links">
+            <li><a href="impressum.html">Impressum &amp; Offenlegung</a></li>
+            <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+            <li><a href="datenschutz.html#cookie-einstellungen">Cookie-Einstellungen (Mock)</a></li>
+            <li><a href="lizenz.html">Lizenzbedingungen (EULA)</a></li>
+            <li><a href="urheberrecht.html">Urheberrecht &amp; Medienverzeichnis</a></li>
+            <li><a href="barrierefreiheit.html">Barrierefreiheitserklärung</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Ash Pinnacle GmbH, Wien. Alle Rechte vorbehalten.</span>
+        <span>Konzipiert nach WCAG 2.2 Level AA · Statische Website ohne Tracking</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
